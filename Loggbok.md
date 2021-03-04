@@ -1,0 +1,1 @@
+Idag har jag skissat mer och börjat med min databas. 
