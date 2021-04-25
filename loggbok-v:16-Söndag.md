@@ -1,0 +1,1 @@
+Idag och under veckan har jag gjort mycket. Jag har lagt till element i min databas, skrivit mycket kod till min sida, fått inloggningen att fungera samt skrivit css.
